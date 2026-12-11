@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 21552,
       "digest": "sha256:cbad66ea9e688bb8d0c7c183695e831888544216c38a175e6cd1519225e6233c",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-11-07T16:39:18Z",
       "updated_at": "2026-11-07T16:39:19Z",
       "browser_download_url": "https://github.com/wentbackward/nv-monitor/releases/download/v1.15.0/demo-load-linux-amd64"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 71920,
       "digest": "sha256:424a86a3301d25d9296e03cf5aa49c61b4c3e7df074400d26cd33bf6e4f7a098",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-11-07T16:39:18Z",
       "updated_at": "2026-11-07T16:39:19Z",
       "browser_download_url": "https://github.com/wentbackward/nv-monitor/releases/download/v1.15.0/demo-load-linux-arm64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 90312,
       "digest": "sha256:5012e49b2ebf0f8bd5e9677aab6798395a8142373b8263a85458bf410bbefd71",
-      "download_count": 82,
+      "download_count": 86,
       "created_at": "2026-11-07T16:39:18Z",
       "updated_at": "2026-11-07T16:39:18Z",
       "browser_download_url": "https://github.com/wentbackward/nv-monitor/releases/download/v1.15.0/nv-monitor-linux-amd64"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 145088,
       "digest": "sha256:8ece23a74686e5ba20ae62e356ba278c112275b297b36303907bb86b271b8bce",
-      "download_count": 56,
+      "download_count": 60,
       "created_at": "2026-11-07T16:39:18Z",
       "updated_at": "2026-11-07T16:39:18Z",
       "browser_download_url": "https://github.com/wentbackward/nv-monitor/releases/download/v1.15.0/nv-monitor-linux-arm64"
