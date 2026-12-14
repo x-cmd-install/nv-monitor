@@ -36,22 +36,22 @@ Total: **3,102** lines of code across **10** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 331 · **Forks**: 46 · **Open issues**: 9 · **Contributors**: 6
+- **Stars**: 331 · **Forks**: 47 · **Open issues**: 9 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 31 · **Open PRs**: 0 · **Closed issues**: 9 · **Open issues**: 0 · **Commits**: 124
+- **Releases**: 25 · **Merged PRs**: 31 · **Open PRs**: 1 · **Closed issues**: 9 · **Open issues**: 0 · **Commits**: 124
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 1 | 0 | 0 | 0 | 0 | 2 |
-| 90d | 2026-09-14 | 1 | 0 | 0 | 1 | 0 | 2 |
-| last180d | 2026-06-16 | 2 | 0 | 0 | 1 | 0 | 3 |
-| 360d | 2025-12-18 | 25 | 31 | 0 | 9 | 0 | 94 |
-| last720d | 2024-12-23 | 25 | 31 | 0 | 9 | 0 | 124 |
+| 30d | 2026-11-14 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-15 | 1 | 0 | 1 | 0 | 0 | 2 |
+| 90d | 2026-09-15 | 1 | 0 | 1 | 1 | 0 | 2 |
+| last180d | 2026-06-17 | 2 | 0 | 1 | 1 | 0 | 3 |
+| 360d | 2025-12-19 | 25 | 31 | 1 | 9 | 0 | 94 |
+| last720d | 2024-12-24 | 25 | 31 | 1 | 9 | 0 | 124 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for nv-monitor lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:30:33Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:16:43Z._
